@@ -1,12 +1,12 @@
 {
-  "codigo": 5,
-  "nombre": "0.1.4",
-  "archivo": "app-0.1.4.apk",
-  "bytes": 37636427,
-  "sha256": "67efc255762f51b4bae3a31888d37f47277ea68e1a126d0a7f8b810843a8bcc0",
+  "codigo": 6,
+  "nombre": "0.2.0",
+  "archivo": "app-0.2.0.apk",
+  "bytes": 38154278,
+  "sha256": "79bb703706265d0ceb3ae8a50819bb4844fb1f077538b6d9632f4a7d99982fc1",
   "novedades": [
-    "Busca versiones nuevas cada vez que abres la app",
-    "Menú: Buscar actualizaciones",
-    "Corregido: no se abría ningún PDF en la mayoría de los móviles"
+    "Resalta y subraya texto, dibuja, pon notas y añade texto",
+    "El zoom se centra en los dedos",
+    "Deshacer también desde el lector"
   ]
 }
