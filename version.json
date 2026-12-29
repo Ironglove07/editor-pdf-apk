@@ -1,12 +1,13 @@
 {
-  "codigo": 7,
-  "nombre": "0.3.0",
-  "archivo": "app-0.3.0.apk",
-  "bytes": 38379078,
-  "sha256": "ba51c9194f55a8bf8139e632b3121a1ec9456c0e1068da07e3f43321619a8f63",
+  "codigo": 8,
+  "nombre": "0.3.1",
+  "archivo": "app-0.3.1.apk",
+  "bytes": 38472818,
+  "sha256": "6b470a70ab2504254ed6ce67035b6dde89efa136d4d705ae38fa408e6a0117ae",
   "novedades": [
-    "Rellena formularios tocando los campos",
-    "Firma con el dedo o con tu certificado digital",
-    "Mantén pulsado un PDF reciente para elegir varios y quitarlos o eliminarlos"
+    "El recuadro de la firma digital aparece provisional: lo mueves y confirmas",
+    "Dos estilos de recuadro, Acrobat y Autofirma, a elegir en Ajustes",
+    "El DNI ya no se ve entero en el recuadro",
+    "Cada firma se comprueba antes de guardar el PDF"
   ]
 }
