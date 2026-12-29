@@ -1,10 +1,11 @@
 {
-  "codigo": 3,
-  "nombre": "0.1.2",
-  "archivo": "app-0.1.2.apk",
-  "bytes": 37620011,
-  "sha256": "2d33f940d32f4f1eaac84905dbdf22a10ec42967e9d5ed77bc4b8ffa23652ca2",
+  "codigo": 4,
+  "nombre": "0.1.3",
+  "archivo": "app-0.1.3.apk",
+  "bytes": 37620043,
+  "sha256": "3743678d1f8ad88db836a37337b603e108c6b95d51b543c32b94ee7f28ca0c84",
   "novedades": [
-    "Versión de prueba para comprobar que la app se actualiza sola. No cambia nada más."
+    "Corregido: no se abría ningún PDF en la mayoría de los móviles",
+    "Si algo falla al abrir, el aviso explica mejor la causa"
   ]
 }
