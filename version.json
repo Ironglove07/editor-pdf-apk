@@ -1,12 +1,12 @@
 {
-  "codigo": 6,
-  "nombre": "0.2.0",
-  "archivo": "app-0.2.0.apk",
-  "bytes": 38154278,
-  "sha256": "79bb703706265d0ceb3ae8a50819bb4844fb1f077538b6d9632f4a7d99982fc1",
+  "codigo": 7,
+  "nombre": "0.3.0",
+  "archivo": "app-0.3.0.apk",
+  "bytes": 38379078,
+  "sha256": "ba51c9194f55a8bf8139e632b3121a1ec9456c0e1068da07e3f43321619a8f63",
   "novedades": [
-    "Resalta y subraya texto, dibuja, pon notas y añade texto",
-    "El zoom se centra en los dedos",
-    "Deshacer también desde el lector"
+    "Rellena formularios tocando los campos",
+    "Firma con el dedo o con tu certificado digital",
+    "Mantén pulsado un PDF reciente para elegir varios y quitarlos o eliminarlos"
   ]
 }
