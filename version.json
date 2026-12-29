@@ -1,0 +1,10 @@
+{
+  "codigo": 2,
+  "nombre": "0.1.1",
+  "archivo": "app-0.1.1.apk",
+  "bytes": 37620007,
+  "sha256": "391457e8d181f28dd9ea5ea218d58f775a9dc89b2a37664686cef709b6953093",
+  "novedades": [
+    "La app se actualiza sola desde aquí"
+  ]
+}
