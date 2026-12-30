@@ -1,11 +1,11 @@
 {
-  "codigo": 15,
-  "nombre": "0.7.1",
-  "archivo": "app-0.7.1.apk",
-  "bytes": 38958114,
-  "sha256": "be2b4b7bb9bd2918d4d0371923fd2f60f63e7af32b7ccb7f7cbbe4e400537457",
+  "codigo": 16,
+  "nombre": "0.7.2",
+  "archivo": "app-0.7.2.apk",
+  "bytes": 38990882,
+  "sha256": "080a5362add22f7dc65457e5ee3551ce4a9e84b140039da3763c13103928c4f2",
   "novedades": [
-    "Al editar texto, mantén pulsada una palabra para seleccionarla",
-    "El recuadro de la firma digital se puede arrastrar a otra página"
+    "Al escribir en una línea suelta, el texto sigue debajo en vez de salirse",
+    "El recuadro que la rodea crece y lo de debajo baja"
   ]
 }
