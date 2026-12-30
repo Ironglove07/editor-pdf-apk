@@ -1,12 +1,13 @@
 {
-  "codigo": 12,
-  "nombre": "0.6.0",
-  "archivo": "app-0.6.0.apk",
-  "bytes": 38820246,
-  "sha256": "13822e8fd1d427d55c128cbb4a40cce428b907a0f4c31b106b51cc6be7c411f3",
+  "codigo": 13,
+  "nombre": "0.6.1",
+  "archivo": "app-0.6.1.apk",
+  "bytes": 38873182,
+  "sha256": "f1d0aba8ace1d4acc34733590c79423c904fdb098ce41e8cc9964b0d83e02c8b",
   "novedades": [
-    "Al corregir un texto, las letras que el PDF no trae salen con el mismo grosor y estilo que las demás",
-    "Al mover una página, una línea azul con su número marca dónde quedará",
-    "Tamaño de letra en puntos al escribir texto nuevo"
+    "Al cambiar texto ves la letra definitiva, con su negrita, en más PDF",
+    "Las letras que faltan salen con el grosor correcto también en esos PDF",
+    "Lo que escribes ya no se sale del cuadro, y los testigos marcan lo seleccionado",
+    "El tamaño y el color del texto nuevo se eligen al escribirlo"
   ]
 }
