@@ -1,12 +1,11 @@
 {
-  "codigo": 14,
-  "nombre": "0.7.0",
-  "archivo": "app-0.7.0.apk",
-  "bytes": 38941730,
-  "sha256": "879c1509ec7807fc687be0718f7a4b3455b6e9e09dc68f313f20fb5335b91f0f",
+  "codigo": 15,
+  "nombre": "0.7.1",
+  "archivo": "app-0.7.1.apk",
+  "bytes": 38958114,
+  "sha256": "be2b4b7bb9bd2918d4d0371923fd2f60f63e7af32b7ccb7f7cbbe4e400537457",
   "novedades": [
-    "Cambia tamaño, color, negrita y cursiva del texto que ya trae el PDF, con una barra junto a lo que eliges",
-    "Para todo el párrafo o la línea, pulsa «Formato»",
-    "Las letras que no traía el PDF quedan mejor colocadas"
+    "Al editar texto, mantén pulsada una palabra para seleccionarla",
+    "El recuadro de la firma digital se puede arrastrar a otra página"
   ]
 }
