@@ -1,12 +1,12 @@
 {
-  "codigo": 10,
-  "nombre": "0.4.0",
-  "archivo": "app-0.4.0.apk",
-  "bytes": 38658922,
-  "sha256": "d4ab4bddd450065f3512afa326072e932a9ae07d60604dd3993e65214479055b",
+  "codigo": 11,
+  "nombre": "0.5.0",
+  "archivo": "app-0.5.0.apk",
+  "bytes": 38744314,
+  "sha256": "459ef18d05c17ae6b6e329a6fe3c4f1516a378627ae593bbfdcb4ebf59ab1db6",
   "novedades": [
-    "Corregir el texto del PDF: con «Texto», toca una línea azul y escribe encima",
-    "Ves la misma letra del PDF mientras escribes",
-    "Se puede deshacer, y si algo no cabe la app te avisa"
+    "Cambiar párrafos enteros: escribe encima y las líneas se recolocan solas",
+    "Lo de debajo baja si el párrafo crece, y si no cabe la app te avisa",
+    "Con «Solo esta línea» corriges una sola línea"
   ]
 }
