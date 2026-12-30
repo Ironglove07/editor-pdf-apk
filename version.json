@@ -1,13 +1,10 @@
 {
-  "codigo": 8,
-  "nombre": "0.3.1",
-  "archivo": "app-0.3.1.apk",
-  "bytes": 38472818,
-  "sha256": "6b470a70ab2504254ed6ce67035b6dde89efa136d4d705ae38fa408e6a0117ae",
+  "codigo": 9,
+  "nombre": "0.3.2",
+  "archivo": "app-0.3.2.apk",
+  "bytes": 38472850,
+  "sha256": "49d8e8167ef7582b7621fa6df9a81a835d613f065bff0f62affe4027203aa780",
   "novedades": [
-    "El recuadro de la firma digital aparece provisional: lo mueves y confirmas",
-    "Dos estilos de recuadro, Acrobat y Autofirma, a elegir en Ajustes",
-    "El DNI ya no se ve entero en el recuadro",
-    "Cada firma se comprueba antes de guardar el PDF"
+    "Pide la huella o el PIN del móvil antes de cada firma con certificado"
   ]
 }
