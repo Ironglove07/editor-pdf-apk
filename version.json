@@ -1,10 +1,12 @@
 {
-  "codigo": 9,
-  "nombre": "0.3.2",
-  "archivo": "app-0.3.2.apk",
-  "bytes": 38472850,
-  "sha256": "49d8e8167ef7582b7621fa6df9a81a835d613f065bff0f62affe4027203aa780",
+  "codigo": 10,
+  "nombre": "0.4.0",
+  "archivo": "app-0.4.0.apk",
+  "bytes": 38658922,
+  "sha256": "d4ab4bddd450065f3512afa326072e932a9ae07d60604dd3993e65214479055b",
   "novedades": [
-    "Pide la huella o el PIN del móvil antes de cada firma con certificado"
+    "Corregir el texto del PDF: con «Texto», toca una línea azul y escribe encima",
+    "Ves la misma letra del PDF mientras escribes",
+    "Se puede deshacer, y si algo no cabe la app te avisa"
   ]
 }
