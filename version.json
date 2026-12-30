@@ -1,12 +1,12 @@
 {
-  "codigo": 11,
-  "nombre": "0.5.0",
-  "archivo": "app-0.5.0.apk",
-  "bytes": 38744314,
-  "sha256": "459ef18d05c17ae6b6e329a6fe3c4f1516a378627ae593bbfdcb4ebf59ab1db6",
+  "codigo": 12,
+  "nombre": "0.6.0",
+  "archivo": "app-0.6.0.apk",
+  "bytes": 38820246,
+  "sha256": "13822e8fd1d427d55c128cbb4a40cce428b907a0f4c31b106b51cc6be7c411f3",
   "novedades": [
-    "Cambiar párrafos enteros: escribe encima y las líneas se recolocan solas",
-    "Lo de debajo baja si el párrafo crece, y si no cabe la app te avisa",
-    "Con «Solo esta línea» corriges una sola línea"
+    "Al corregir un texto, las letras que el PDF no trae salen con el mismo grosor y estilo que las demás",
+    "Al mover una página, una línea azul con su número marca dónde quedará",
+    "Tamaño de letra en puntos al escribir texto nuevo"
   ]
 }
