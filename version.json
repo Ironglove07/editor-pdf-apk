@@ -1,13 +1,12 @@
 {
-  "codigo": 13,
-  "nombre": "0.6.1",
-  "archivo": "app-0.6.1.apk",
-  "bytes": 38873182,
-  "sha256": "f1d0aba8ace1d4acc34733590c79423c904fdb098ce41e8cc9964b0d83e02c8b",
+  "codigo": 14,
+  "nombre": "0.7.0",
+  "archivo": "app-0.7.0.apk",
+  "bytes": 38941730,
+  "sha256": "879c1509ec7807fc687be0718f7a4b3455b6e9e09dc68f313f20fb5335b91f0f",
   "novedades": [
-    "Al cambiar texto ves la letra definitiva, con su negrita, en más PDF",
-    "Las letras que faltan salen con el grosor correcto también en esos PDF",
-    "Lo que escribes ya no se sale del cuadro, y los testigos marcan lo seleccionado",
-    "El tamaño y el color del texto nuevo se eligen al escribirlo"
+    "Cambia tamaño, color, negrita y cursiva del texto que ya trae el PDF, con una barra junto a lo que eliges",
+    "Para todo el párrafo o la línea, pulsa «Formato»",
+    "Las letras que no traía el PDF quedan mejor colocadas"
   ]
 }
