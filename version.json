@@ -1,11 +1,11 @@
 {
-  "codigo": 16,
-  "nombre": "0.7.2",
-  "archivo": "app-0.7.2.apk",
-  "bytes": 38990882,
-  "sha256": "080a5362add22f7dc65457e5ee3551ce4a9e84b140039da3763c13103928c4f2",
+  "codigo": 17,
+  "nombre": "0.8.0",
+  "archivo": "app-0.8.0.apk",
+  "bytes": 39023650,
+  "sha256": "5e116e7842286a234cc2de50b4bf519c62d04dedd3c2bff22007f12a13af823c",
   "novedades": [
-    "Al escribir en una línea suelta, el texto sigue debajo en vez de salirse",
-    "El recuadro que la rodea crece y lo de debajo baja"
+    "Imprimir: elige impresora, copias y páginas desde el icono de arriba",
+    "Al editar texto, mantén pulsado y mueve el dedo: una lupa te ayuda a colocar la barrita"
   ]
 }
