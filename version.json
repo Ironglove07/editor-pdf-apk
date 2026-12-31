@@ -1,10 +1,10 @@
 {
-  "codigo": 18,
-  "nombre": "0.8.1",
-  "archivo": "app-0.8.1.apk",
-  "bytes": 39023650,
-  "sha256": "2ff3cf4c535f343cf534df627206b3362d65a3548445ad2dfe417800f633b814",
+  "codigo": 19,
+  "nombre": "0.8.2",
+  "archivo": "app-0.8.2.apk",
+  "bytes": 39040034,
+  "sha256": "d0da7ebaeb80f1121d5cd8099b8407729733436e645538843c741226641b48ed",
   "novedades": [
-    "El zoom al tocar dos veces crece y vuelve con suavidad"
+    "En Páginas, al girar una página se ve el movimiento"
   ]
 }
