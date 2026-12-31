@@ -1,10 +1,14 @@
 {
-  "codigo": 19,
-  "nombre": "0.8.2",
-  "archivo": "app-0.8.2.apk",
-  "bytes": 39040034,
-  "sha256": "d0da7ebaeb80f1121d5cd8099b8407729733436e645538843c741226641b48ed",
+  "codigo": 20,
+  "nombre": "0.9.0",
+  "archivo": "app-0.9.0.apk",
+  "bytes": 44236885,
+  "sha256": "c301246cc363ce622252f789677f0312bb164a829cae6178b8786a62f909053f",
   "novedades": [
-    "En Páginas, al girar una página se ve el movimiento"
+    "Formularios: escribe dentro del propio campo",
+    "Cambia el ancho de un texto arrastrando la esquina del cuadro",
+    "La firma dibujada se puede llevar a otra página",
+    "En los PDF con contraseña ya puedes cambiar el texto y firmar",
+    "Reconoce el texto de los escaneados, para buscarlo y copiarlo, sin internet"
   ]
 }
