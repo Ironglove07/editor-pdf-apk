@@ -1,14 +1,11 @@
 {
-  "codigo": 20,
-  "nombre": "0.9.0",
-  "archivo": "app-0.9.0.apk",
-  "bytes": 44236885,
-  "sha256": "c301246cc363ce622252f789677f0312bb164a829cae6178b8786a62f909053f",
+  "codigo": 21,
+  "nombre": "0.9.1",
+  "archivo": "app-0.9.1.apk",
+  "bytes": 44253269,
+  "sha256": "81c1753aed1073934298c0ed57eea06df3df89afbb3bfb5236371a579f4a256b",
   "novedades": [
-    "Formularios: escribe dentro del propio campo",
-    "Cambia el ancho de un texto arrastrando la esquina del cuadro",
-    "La firma dibujada se puede llevar a otra página",
-    "En los PDF con contraseña ya puedes cambiar el texto y firmar",
-    "Reconoce el texto de los escaneados, para buscarlo y copiarlo, sin internet"
+    "El recuadro de la firma con certificado cambia de tamaño desde cualquier esquina",
+    "Ventana «Firmar» más clara, con el certificado primero"
   ]
 }
