@@ -1,11 +1,10 @@
 {
-  "codigo": 21,
-  "nombre": "0.9.1",
-  "archivo": "app-0.9.1.apk",
-  "bytes": 44253269,
-  "sha256": "81c1753aed1073934298c0ed57eea06df3df89afbb3bfb5236371a579f4a256b",
+  "codigo": 22,
+  "nombre": "0.9.2",
+  "archivo": "app-0.9.2.apk",
+  "bytes": 44253265,
+  "sha256": "0e53e983482ff898939fdb4684906ea75d4e306fc23835b539925d46fd9340f6",
   "novedades": [
-    "El recuadro de la firma con certificado cambia de tamaño desde cualquier esquina",
-    "Ventana «Firmar» más clara, con el certificado primero"
+    "La app pasa a llamarse PDFist"
   ]
 }
